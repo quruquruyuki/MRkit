@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TMR Tool box">
+<meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14201c" media="(prefers-color-scheme: dark)">
+<title>TMR Tool box</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+  :root { color-scheme: light dark; --bg:#f4f1e8; --card:#fffdf8; --fg:#1d2b27; --sub:#5d6a65; --line:#ded9ca; --accent:#1f5c4d; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14201c; --card:#1d2c27; --fg:#eef2ee; --sub:#a3b1ab; --line:#30423b; --accent:#7cc4ae; } }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif; }
+  main { max-width:920px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 28px) 16px calc(env(safe-area-inset-bottom) + 32px); }
+  h1 { font-size:26px; line-height:1.2; margin:0 4px 20px; }
+  ul { list-style:none; margin:0; padding:0; display:grid; gap:10px; grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr)); }
+  a { display:flex; align-items:center; gap:14px; height:100%; min-height:80px; padding:12px 14px; background:var(--card); border:1px solid var(--line); border-radius:16px; color:inherit; text-decoration:none; transition:transform .12s, border-color .12s; }
+  a:hover { border-color:var(--accent); }
+  a:active { transform:scale(.98); }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  img { width:52px; height:52px; border-radius:12px; flex:none; box-shadow:0 0 0 1px var(--line); }
+  b { display:block; font-size:17px; }
+  span span { display:block; font-size:13px; color:var(--sub); }
+  @media (prefers-reduced-motion: reduce) { a { transition:none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>TMR Tool box</h1>
+  <!-- 道具を足すときは <li> を1つコピーして、リンク・アイコン・名前・説明を変える -->
+  <ul>
+    <li><a href="/MR-schedule/"><img src="icons/schedule.png" alt=""><span><b>MR schedule</b><span>面会ルールから訪問予定を組む</span></span></a></li>
+    <li><a href="/kampo-kurabe/"><img src="icons/kurabe.png" alt=""><span><b>漢方くらべ</b><span>同じ処方を各社で比べる</span></span></a></li>
+    <li><a href="/bunken/"><img src="icons/bunken.png" alt=""><span><b>文献ノート</b><span>英語の論文を対訳で読む・探す</span></span></a></li>
+    <li><a href="/Suikou/"><img src="icons/suikou.png" alt=""><span><b>推敲</b><span>文章とメールを見直す</span></span></a></li>
+    <li><a href="/Copipe/"><img src="icons/copipe.png" alt=""><span><b>コピペ</b><span>定型文を順番に貼り付ける</span></span></a></li>
+    <li><a href="/pdf-app/"><img src="icons/pdf.png" alt=""><span><b>PDFノート</b><span>PDFに書き込む・編集する</span></span></a></li>
+    <li><a href="/Okuru/"><img src="icons/okuru.png" alt=""><span><b>Okuru</b><span>端末から端末へファイルを送る</span></span></a></li>
+  </ul>
+</main>
+<script>
+  // パソコンのブラウザでは道具箱を残したまま、新しいタブで開く
+  if (matchMedia("(hover: hover) and (pointer: fine)").matches && !matchMedia("(display-mode: standalone)").matches)
+    document.querySelectorAll("a").forEach(a => { a.target = "_blank"; a.rel = "noopener"; });
+</script>
+</body>
+</html>
