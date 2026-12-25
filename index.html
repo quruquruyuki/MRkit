@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="MRkit">
-<meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14201c" media="(prefers-color-scheme: dark)">
 <title>MRkit</title>
 <link rel="manifest" href="manifest.json">
@@ -20,14 +20,19 @@
   main { max-width:920px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 28px) 16px calc(env(safe-area-inset-bottom) + 32px); }
   h1 { font-size:26px; line-height:1.2; margin:0 4px 20px; }
   ul { list-style:none; margin:0; padding:0; display:grid; gap:10px; grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr)); }
-  a { display:flex; align-items:center; gap:14px; height:100%; min-height:80px; padding:12px 14px; background:var(--card); border:1px solid var(--line); border-radius:16px; color:inherit; text-decoration:none; transition:transform .12s, border-color .12s; }
+  a { display:flex; align-items:center; gap:14px; height:100%; min-height:80px; padding:12px 14px; background:var(--card); border:1px solid var(--line); border-radius:8px; color:inherit; text-decoration:none; transition:transform .12s, border-color .12s; }
   a:hover { border-color:var(--accent); }
   a:active { transform:scale(.98); }
   a:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
-  img { width:52px; height:52px; border-radius:12px; flex:none; box-shadow:0 0 0 1px var(--line); }
+  img { width:52px; height:52px; border-radius:6px; flex:none; box-shadow:0 0 0 1px var(--line); }
   b { display:block; font-size:17px; }
   span span { display:block; font-size:13px; color:var(--sub); }
   @media (prefers-reduced-motion: reduce) { a { transition:none; } }
+
+/* ── Notion風（2026-12-25） ── */
+:root{--bg:#fff;--card:#fff;--fg:#37352f;--sub:#787774;--line:#e9e9e7;--accent:#2383e2}
+@media (prefers-color-scheme: dark){:root{--bg:#191919;--card:#202020;--fg:#d4d4d4;--sub:#9b9b9b;--line:#2f2f2f;--accent:#529cca}}
+html,body{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;-webkit-font-smoothing:antialiased}
 </style>
 </head>
 <body>
