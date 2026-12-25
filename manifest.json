@@ -1,8 +1,8 @@
 {
-  "name": "TMR Tool box",
-  "short_name": "TMR Tool box",
+  "name": "MRkit",
+  "short_name": "MRkit",
   "lang": "ja",
-  "start_url": "/tmr-toolbox/",
+  "start_url": "/MRkit/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#f4f1e8",
